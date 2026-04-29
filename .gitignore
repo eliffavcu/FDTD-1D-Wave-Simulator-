@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Output figures (Optional: you might want to ignore them if you want a clean repo)
+# figures/*.png
+
+# Environments
+.env
+.venv
+env/
+venv/
